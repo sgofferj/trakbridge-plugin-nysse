@@ -53,7 +53,7 @@ class NyssePlugin(BaseGPSPlugin):  # type: ignore[misc]
             "description": "Real-time bus tracking for Nysse "
             "(Tampere regional transport)",
             "icon": "fas fa-bus",
-            "category": "custom",
+            "category": "osint",
             "min_poll_interval": 1,
             "hide_cot_type": True,
             "config_fields": [
